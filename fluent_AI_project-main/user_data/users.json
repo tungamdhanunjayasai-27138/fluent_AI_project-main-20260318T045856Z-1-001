@@ -1,0 +1,18 @@
+{
+  "admin": {
+    "username": "admin",
+    "hashed_password": "$2b$12$6/hPZ6l/CFRqQWc22vPFfOEVGOH7LQxWpad.fP8es19UddGJAyU/.",
+    "email": "admin@fluentai.com",
+    "role": "admin",
+    "created_at": "2025-11-09T09:10:25.011766",
+    "last_login": "2025-11-09T09:21:49.933148"
+  },
+  "demo": {
+    "username": "demo",
+    "hashed_password": "$2b$12$SXQEE78EJoeog5PQzFB1BuqRFs2Ny9i1vo469AlzpcAL/npkc7KLO",
+    "email": "demo@fluentai.com",
+    "role": "user",
+    "created_at": "2025-11-09T09:10:25.362855",
+    "last_login": "2025-11-09T09:49:20.640971"
+  }
+}

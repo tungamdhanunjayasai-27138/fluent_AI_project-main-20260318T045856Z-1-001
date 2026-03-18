@@ -1,0 +1,16 @@
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9
+joblib>=1.4.0
+numpy>=1.26.0
+librosa>=0.10.2
+soundfile>=0.12.1
+dill>=0.3.8
+google-generativeai>=0.8.3
+python-dotenv>=1.0.1
+audioread>=3.0.1
+scikit-learn>=1.4.0
+ffmpeg-python>=0.2.0
+pydub>=0.25.1
+SpeechRecognition>=3.10.4
+python-jose[cryptography]>=3.3.0

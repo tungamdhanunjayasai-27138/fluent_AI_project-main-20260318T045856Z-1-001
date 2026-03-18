@@ -1,0 +1,50 @@
+{
+  "demo": [
+    {
+      "id": "5c524ec8-baf0-4ecd-8980-a25e089294d1",
+      "transcript": "AI is the latest technology which influences many people and you know that AI is one of the most powerful weapon what we have currently.",
+      "reference_text": "",
+      "difficulty": "medium",
+      "fluency_score": 55.0,
+      "pronunciation_score": 70.0,
+      "words_correct": [],
+      "words_missed": [],
+      "ai_feedback": "You spoke 25 words in 16.3 seconds. Good expression!",
+      "audio_id": "598b7e22-8a3c-4b48-b6ec-458c3718b398",
+      "timestamp": "2025-11-09T09:23:11.733092",
+      "saved_at": "2025-11-09T09:23:11.743078",
+      "session_type": "jam"
+    },
+    {
+      "id": "2cb7520e-cf93-4aae-a32d-689b6fd8cef7",
+      "transcript": "aware that most people equate creativity and humor as an under standard part and clearly thinking quickly and expressing yourself.",
+      "reference_text": "In a world that moves swiftly, those who adapt with creativity and confidence stand apart. Speaking clearly, thinking quickly, and expressing yourself effectively define success in every field.",
+      "difficulty": "medium",
+      "fluency_score": 14.39,
+      "pronunciation_score": 32.14,
+      "words_correct": [
+        "that",
+        "creativity",
+        "and",
+        "clearly",
+        "thinking",
+        "quickly",
+        "and",
+        "expressing",
+        "yourself"
+      ],
+      "words_missed": [
+        "in",
+        "a",
+        "world",
+        "moves",
+        "swiftly"
+      ],
+      "ai_feedback": "Well done! Try to complete the full passage.",
+      "audio_id": "089ab55f-83c5-4010-83a4-79c25af9f4e7",
+      "timestamp": "2025-11-09T09:48:11.254463",
+      "saved_at": "2025-11-09T09:48:11.264194",
+      "session_type": "practice"
+    }
+  ]
+}
